@@ -2,15 +2,15 @@
 # Auto-updated by GitHub Actions
 
 cask "r-shell" do
-  version "3.6.0"
+  version "3.6.1"
   
   on_arm do
-    sha256 "e31b26a38555be8ce95a98d18f24e2bddadc4e00a0814ffd9cebe52586b6ee9d"
+    sha256 "28b398c8fb8ab326235389707a2d9857ae5a7f164924197d41444fc72dbf7b9e"
     url "https://github.com/GOODBOY008/r-shell/releases/download/v#{version}/r-shell_#{version}_aarch64.dmg"
   end
   
   on_intel do
-    sha256 "4521629ca29871610288d4e3e70f51c08aaeece803142ad6a939a8518b8192f7"
+    sha256 "68f26e49b2915a8ee28ac48153a9c5d20e8002084a1e8ea03dd91040cb319ad2"
     url "https://github.com/GOODBOY008/r-shell/releases/download/v#{version}/r-shell_#{version}_x64.dmg"
   end
 
